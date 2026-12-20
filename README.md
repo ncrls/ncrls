@@ -8,7 +8,7 @@ I’m interested in statistical inference and experimentation. In one applied st
 
 - **[Sequential hypothesis testing](https://github.com/ncrls/coursework)** — Coursework on extending Wald’s sequential testing framework to two alternatives. I explored stopping boundaries for two-dimensional random walks and evaluated them through simulation.
 - **[Clustering archaeological artifacts](https://github.com/ncrls/axes-cluster)** — I used Python and R to explore whether measurements of archaeological axe heads support an existing classification, and applied hierarchical clustering to explore alternative groupings.
-- **[PQ-PQ goodness-of-fit test](https://github.com/ncrls/pq-pq-criterion)** — A simulation study of a goodness-of-fit statistic based on distribution and quantile functions, with comparisons against classical tests.
+- **[PQ-PQ goodness-of-fit test](https://github.com/ncrls/pq-pq-criterion)** — An exploratory simulation study of a goodness-of-fit statistic based on distribution and quantile functions.
 
 **Tools:** Python, R, NumPy, pandas, SciPy, scikit-learn, Jupyter
 
